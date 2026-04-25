@@ -1,0 +1,6 @@
+streamlit
+ultralytics
+ensemble-boxes
+opencv-python-headless
+numpy
+Pillow
